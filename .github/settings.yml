@@ -1,0 +1,7 @@
+# About box, topics and visibility for this repo. The Settings GitHub App
+# applies this on push to main.
+repository:
+  description: "Profile README for RkSinghDeo: services, strongest projects and the latest notes, refreshed daily by a small Action."
+  homepage: https://rksinghdeo.github.io
+  topics: profile-readme, aws, data-engineering
+  private: true
