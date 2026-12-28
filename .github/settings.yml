@@ -4,4 +4,4 @@ repository:
   description: "Profile README for RkSinghDeo: services, strongest projects and the latest notes, refreshed daily by a small Action."
   homepage: https://rksinghdeo.github.io
   topics: profile-readme, aws, data-engineering
-  private: true
+  private: false
