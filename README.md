@@ -20,6 +20,7 @@ Each one has CI that runs its tests and a `cdk synth`, so you can clone it and c
 **Latest notes** from [aws-data-notes](https://github.com/RkSinghDeo/aws-data-notes), where every snippet runs in CI:
 
 <!-- notes:start -->
+- [list_objects_v2 stops at 1,000 keys and does not raise](https://github.com/RkSinghDeo/aws-data-notes/blob/main/lambda/list-objects-v2-stops-at-1000-keys.md) (2026-12-28)
 - [A rolling 7 row window is not a 7 day window](https://github.com/RkSinghDeo/aws-data-notes/blob/main/redshift/rolling-7-rows-is-not-7-days.md) (2026-12-27)
 - [\bpii\b does not match pii_customers](https://github.com/RkSinghDeo/aws-data-notes/blob/main/bedrock/word-boundary-misses-pii-tables.md) (2026-12-27)
 <!-- notes:end -->
